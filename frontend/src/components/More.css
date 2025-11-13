@@ -1,0 +1,139 @@
+/* ===== Page Container ===== */
+.more-page {
+  padding: 100px 20px 50px 20px;
+  background-color: #f9fff8;
+  min-height: 100vh;
+}
+
+.more-page h1 {
+  color: #2c662d;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ===== Vertical Layout ===== */
+.more-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+/* ===== Each Card ===== */
+.more-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.more-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* ===== Horizontal Content ===== */
+.more-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ===== Icon ===== */
+.more-icon {
+  font-size: 2.2rem;
+  color: #2c662d;
+  flex-shrink: 0;
+}
+
+/* ===== Text ===== */
+.more-text h3 {
+  font-size: 1.15rem;
+  color: #2c662d;
+  margin: 0 0 5px 0;
+}
+
+.more-text p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
+
+/* ===== Badge ===== */
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #3a8d3f;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* ==================== Responsive ==================== */
+
+/* Mobile */
+@media (max-width: 480px) {
+  .more-card {
+    max-width: 95%;
+  }
+
+  .more-icon {
+    font-size: 1.8rem;
+  }
+
+  .more-text h3 {
+    font-size: 1rem;
+  }
+
+  .more-text p {
+    font-size: 0.85rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .more-card {
+    max-width: 380px;
+  }
+
+  .more-icon {
+    font-size: 2rem;
+  }
+
+  .more-text h3 {
+    font-size: 1.1rem;
+  }
+
+  .more-text p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Large Desktops */
+@media (min-width: 769px) {
+  .more-card {
+    max-width: 450px;
+  }
+
+  .more-icon {
+    font-size: 2.2rem;
+  }
+
+  .more-text h3 {
+    font-size: 1.15rem;
+  }
+
+  .more-text p {
+    font-size: 0.9rem;
+  }
+}

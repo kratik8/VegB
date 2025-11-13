@@ -1,0 +1,58 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 65px;
+  background: #ffffff;
+  display: none; /* ✅ hide by default */
+  justify-content: space-around;
+  align-items: center;
+  border-top: 1px solid #dcdcdc;
+  z-index: 1000;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #555;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  padding: 6px 0;
+}
+
+.nav-item i {
+  font-size: 22px;
+}
+
+/* ✅ Active state */
+.nav-item.active {
+  color: #2ecc71;
+}
+
+.nav-item.active i {
+  color: #2ecc71;
+}
+
+/* ✅ Show only on mobile */
+@media (max-width: 768px) {
+  .bottom-nav {
+    display: flex;
+  }
+}
+
+/* ✅ Extra small screens */
+@media (max-width: 480px) {
+  .bottom-nav {
+    height: 60px;
+  }
+  .nav-item i {
+    font-size: 20px;
+  }
+  .nav-item {
+    font-size: 12px;
+  }
+}

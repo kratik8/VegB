@@ -1,0 +1,93 @@
+/* src/components/admin/orders/OrdersPage.css */
+
+.orders-page {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.orders-header select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+  border-bottom: 1px solid #eee;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.orders-table th {
+  background: #f5f6fa;
+  font-weight: 600;
+  color: #333;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.status-badge.pending {
+  background: #fff7e6;
+  color: #e67e22;
+}
+
+.status-badge.completed {
+  background: #eafbea;
+  color: #27ae60;
+}
+
+.btn-complete {
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-complete:hover {
+  background: #1e8f4f;
+}
+
+.btn-pending {
+  background: #aaa;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+.orders-loading {
+  text-align: center;
+  padding: 50px;
+  font-size: 18px;
+  color: #777;
+}
